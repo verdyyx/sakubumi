@@ -1,0 +1,40 @@
+:root {
+    --bg-gradient-start: #07140f;
+    --bg-gradient-end: #040a07;
+    --bg-surface: #0c1a14;
+    --bg-surface-elevated: #11241c;
+    --bg-surface-hover: #152d23;
+    --bg-input: #08130e;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(255, 255, 255, 0.16);
+    --border-focus: #10b981;
+
+    --accent-primary: #10b981;
+    --accent-primary-hover: #059669;
+    --accent-soft: #6ee7b7;
+    --accent-soft-bg: rgba(16, 185, 129, 0.12);
+
+    --text-primary: #ecfdf5;
+    --text-muted: #8aa396;
+    --text-on-accent: #032217;
+
+    --status-success: #10b981;
+    --status-success-bg: rgba(16, 185, 129, 0.14);
+    --status-warning: #f59e0b;
+    --status-warning-bg: rgba(245, 158, 11, 0.14);
+    --status-danger: #f87171;
+    --status-danger-bg: rgba(248, 113, 113, 0.14);
+    --status-info: #38bdf8;
+    --status-info-bg: rgba(56, 189, 248, 0.14);
+    --status-neutral: #94a3b8;
+    --status-neutral-bg: rgba(148, 163, 184, 0.14);
+
+    --radius-card: 20px;
+    --radius-pill: 9999px;
+    --radius-textarea: 18px;
+
+    --shadow-card: 0 18px 40px -24px rgba(0, 0, 0, 0.75);
+    --font-sans: 'Figtree', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --sidebar-width: 264px;
+    --container-max: 1180px;
+}
